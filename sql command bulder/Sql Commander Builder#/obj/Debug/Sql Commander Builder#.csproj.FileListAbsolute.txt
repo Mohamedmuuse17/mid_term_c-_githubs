@@ -1,0 +1,11 @@
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\bin\Debug\Sql Commander Builder#.exe.config
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\bin\Debug\Sql Commander Builder#.exe
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\bin\Debug\Sql Commander Builder#.pdb
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql Commander Builder#.csproj.AssemblyReference.cache
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql_Commander_Builder_.Form1.resources
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql_Commander_Builder_.Properties.Resources.resources
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql Commander Builder#.csproj.GenerateResource.cache
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql Commander Builder#.csproj.CoreCompileInputs.cache
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql Commander Builder#.exe
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql Commander Builder#.pdb
+C:\Users\Omistaja\Desktop\file\Sql Commander Builder#\obj\Debug\Sql Commander Builder#.exe.config
