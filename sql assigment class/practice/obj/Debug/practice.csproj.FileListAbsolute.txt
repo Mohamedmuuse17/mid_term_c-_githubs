@@ -1,0 +1,11 @@
+C:\Users\Omistaja\Desktop\file\practice\bin\Debug\practice.exe.config
+C:\Users\Omistaja\Desktop\file\practice\bin\Debug\practice.exe
+C:\Users\Omistaja\Desktop\file\practice\bin\Debug\practice.pdb
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.csproj.AssemblyReference.cache
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.Form1.resources
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.Properties.Resources.resources
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.csproj.GenerateResource.cache
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.csproj.CoreCompileInputs.cache
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.exe
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.pdb
+C:\Users\Omistaja\Desktop\file\practice\obj\Debug\practice.exe.config
